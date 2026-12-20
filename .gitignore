@@ -1,0 +1,57 @@
+# ===== Secrets: never commit =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.log
+
+# ===== Node / JavaScript =====
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+.vercel/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== Data: raw Amazon data and generated catalog =====
+model/data/raw/
+model/data/catalog.csv
+*.csv.bak
+*.parquet
+*.pkl
+*.joblib
+*.safetensors
+*.bin
+*.onnx
+*.ckpt
+
+# ===== Supabase local dev =====
+supabase/.branches/
+supabase/.temp/
+
+# ===== Editors and OS =====
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
