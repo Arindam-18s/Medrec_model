@@ -20,6 +20,7 @@ HEALTH_RULES = [
     ("Shaving & Grooming", r"razor|shav|trimmer|hair removal"),
     ("Supplements", r"protein|whey|creatine|vitamin|supplement|omega|collagen"),
     ("Home & Hygiene", r"clean|detergent|insect|mosquito|tissue|wipe|soap|dish|descal"),
+    ("Baby Care", r"diaper|mamypoko|pampers|baby|wipes for baby"),
 ]
 FITNESS_RULES = [
     ("Gym Equipment", r"dumbbell|barbell|kettlebell|resistance|band|bench|skipping|rope|gym set|treadmill|weight"),
